@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌤 Weather Dashboard</h1>
+
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <div id="weatherCard" class="weather-card hidden">
+      <h2 id="cityName"></h2>
+      <p id="description"></p>
+      <div class="metrics">
+        <div class="metric">
+          <span class="label">🌡 Temperature</span>
+          <span id="temp"></span>
+        </div>
+        <div class="metric">
+          <span class="label">💧 Humidity</span>
+          <span id="humidity"></span>
+        </div>
+        <div class="metric">
+          <span class="label">💨 Wind Speed</span>
+          <span id="wind"></span>
+        </div>
+        <div class="metric">
+          <span class="label">👁 Visibility</span>
+          <span id="visibility"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="loader" class="loader hidden">Fetching weather...</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
